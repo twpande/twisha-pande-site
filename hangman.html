@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hangman · Twisha Pande</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="hangman.css" rel="stylesheet">
+</head>
+
+<body>
+  <header class="top">
+    <a href="index.html" class="back">← Back to site</a>
+    <h1>Hangman</h1>
+    <span class="lives" id="lives" aria-live="polite"></span>
+  </header>
+
+  <main class="game">
+    <svg class="gallows" viewBox="0 0 200 220" aria-hidden="true">
+      <!-- frame -->
+      <line x1="20" y1="210" x2="180" y2="210" />
+      <line x1="50" y1="210" x2="50" y2="15" />
+      <line x1="50" y1="15" x2="140" y2="15" />
+      <line x1="50" y1="45" x2="80" y2="15" />
+      <line x1="140" y1="15" x2="140" y2="40" />
+      <!-- body parts, revealed one per wrong guess -->
+      <circle class="part" cx="140" cy="58" r="18" />
+      <line class="part" x1="140" y1="76" x2="140" y2="135" />
+      <line class="part" x1="140" y1="90" x2="115" y2="115" />
+      <line class="part" x1="140" y1="90" x2="165" y2="115" />
+      <line class="part" x1="140" y1="135" x2="118" y2="172" />
+      <line class="part" x1="140" y1="135" x2="162" y2="172" />
+    </svg>
+
+    <p class="hint" id="hint"></p>
+    <div class="word" id="word" aria-live="polite"></div>
+    <p class="message" id="message" aria-live="polite">Pick a letter, or type one on your keyboard.</p>
+    <button class="again" id="again" hidden>Play again</button>
+
+    <div class="keyboard" id="keyboard"></div>
+  </main>
+
+  <script src="hangman.js"></script>
+</body>
+</html>

@@ -3,12 +3,12 @@ const WORDS = [
   { word: "twisha", hint: "The name on this website" },
   { word: "piano", hint: "Her main instrument" },
   { word: "climate", hint: "Global ___ Crisis" },
-  { word: "dermatologist", hint: "Her dream career" },
+  { word: "biotechnology", hint: "The field she’s most interested in" },
   { word: "taekwondo", hint: "She earned a black belt in it" },
   { word: "beach", hint: "Favorite place for cleanups" },
-  { word: "novel", hint: "She wrote a sci-fi one" },
+  { word: "genomics", hint: "The kind of data her machine learning project uses" },
   { word: "volunteering", hint: "A favorite hobby" },
-  { word: "queen", hint: "A band she loves" },
+  { word: "producer", hint: "She’s the music ___ of her own debut EP" },
   { word: "sustainability", hint: "What Global Climate Crisis promotes" },
 ];
 const MAX_WRONG = 6;

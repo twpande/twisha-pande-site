@@ -1,12 +1,13 @@
 :root {
-  --peach-50: #fff7f2;
-  --peach-100: #f1e3d3;
-  --peach-200: #fed7ba;
-  --coral: #ea9e8d;
-  --coral-dark: #d9746b;
-  --ink: #3d2b28;
-  --muted: #7a6460;
-  --green: #7fb38a;
+  /* black + teal, matching the main site */
+  --peach-50: #0a0c0c;     /* page background (bottom) */
+  --peach-100: #111616;    /* page background (top) */
+  --peach-200: #233030;
+  --coral: #1d3a37;        /* key background */
+  --coral-dark: #2dd4bf;   /* teal accent */
+  --ink: #ecf5f3;          /* text */
+  --muted: #a7b8b5;
+  --green: #2dd4bf;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -25,10 +26,11 @@ body {
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   padding: 0.9rem clamp(1rem, 4vw, 2.5rem);
-  background: rgba(255, 255, 255, 0.6);
+  background: rgba(10, 12, 12, 0.85);
+  border-bottom: 1px solid #233030;
 }
 .top h1 {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Inter Tight", "Helvetica Neue", Arial, sans-serif; font-weight: 800; letter-spacing: -0.02em;
   font-size: 1.9rem;
   color: var(--coral-dark);
 }
@@ -85,7 +87,7 @@ body {
 .slot.filled { animation: pop 0.3s ease-out; }
 
 .message { min-height: 1.6rem; font-weight: 500; color: var(--muted); }
-.message.win { color: #3f7f4d; font-size: 1.2rem; }
+.message.win { color: var(--coral-dark); font-size: 1.2rem; }
 .message.lose { color: var(--coral-dark); font-size: 1.2rem; }
 
 .again {
@@ -94,7 +96,7 @@ body {
   border: 0;
   border-radius: 999px;
   background: var(--coral-dark);
-  color: white;
+  color: #022622;
   cursor: pointer;
 }
 .again:hover { filter: brightness(1.08); }
@@ -112,13 +114,13 @@ body {
   font-size: clamp(1rem, 4vw, 1.6rem);
   text-transform: uppercase;
   cursor: pointer;
-  box-shadow: 0 4px 0 #c98272;
+  box-shadow: 0 4px 0 #0f2422;
   transition: transform 0.1s, box-shadow 0.1s, background 0.2s;
 }
 .key:hover:not(:disabled) { filter: brightness(1.06); }
-.key:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 #c98272; }
+.key:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 #0f2422; }
 .key:disabled { cursor: default; box-shadow: none; transform: translateY(3px); }
-.key.hit { background: var(--green); color: white; }
-.key.miss { background: #e5d6d0; color: #b3a29d; }
+.key.hit { background: var(--green); color: #022622; }
+.key.miss { background: #161c1c; color: #4d5d5a; }
 
 @keyframes pop { from { transform: scale(0.6); opacity: 0; } to { transform: none; opacity: 1; } }

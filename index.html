@@ -3,256 +3,333 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Twisha Pande — Aspiring Dermatologist, Climate Activist &amp; Pianist</title>
-  <meta name="description" content="Twisha Pande is a Southern California high school student, founder of the non-profit Global Climate Crisis, pianist, and novelist who aspires to become a dermatologist.">
+  <title>Twisha Pande · Portfolio</title>
+  <meta name="description" content="Twisha Pande: Southern California student working across biotechnology, research and community. Purple Pulse lupus journal, machine learning for Williams-Beuren syndrome, UCLA chemistry research, and service.">
   <meta name="author" content="Twisha Pande">
-
-  <!-- Social sharing preview (shown when the link is pasted into a message or post) -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Twisha Pande">
-  <meta property="og:description" content="Aspiring dermatologist · Founder of Global Climate Crisis · Pianist · Novelist">
-  <meta property="og:image" content="aesthetic beach pic.avif">
-  <meta name="theme-color" content="#fff7f2">
-
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23d9746b'/><text x='50%25' y='54%25' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle' dominant-baseline='middle'>TP</text></svg>">
+  <meta property="og:title" content="Twisha Pande · Portfolio">
+  <meta property="og:description" content="Health, research and community projects by Twisha Pande.">
+  <meta property="og:image" content="assets/twisha-headshot.jpg">
+  <meta name="theme-color" content="#0a0c0c">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='32' fill='%232dd4bf'/><text x='50%25' y='55%25' font-family='Arial,sans-serif' font-weight='800' font-size='24' fill='%23101214' text-anchor='middle' dominant-baseline='middle'>TP</text></svg>">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
 
+  <!-- ================= HEADER ================= -->
   <header class="nav" id="nav">
-    <a href="#home" class="nav__brand">Twisha Pande</a>
-    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
+    <a href="#top" class="brand" aria-label="Twisha Pande, back to top">
+      <span class="brand__mark">TP</span>
+      <span class="brand__name">Twisha Pande</span>
+    </a>
     <nav class="nav__links" id="navLinks" aria-label="Main">
-      <a href="#climate">Climate</a>
-      <a href="#medicine">Medicine</a>
-      <a href="#arts">Music &amp; Writing</a>
-      <a href="#service">Service</a>
-      <a href="#achievements">Achievements</a>
+      <a href="#projects">Projects</a>
       <a href="#about">About</a>
-      <a href="resume.pdf" class="nav__cta" target="_blank" rel="noopener">Résumé</a>
+      <a href="#service">Service</a>
+      <a href="#music">Music</a>
     </nav>
+    <a href="#contact" class="status-pill"><span class="dot"></span>Applying to college 2028</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
   </header>
 
   <main id="main">
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="home">
-      <div class="hero__inner">
-        <div class="hero__text">
-          <p class="hero__eyebrow">Class of <mark class="todo">[2027]</mark> · Southern California</p>
-          <h1 class="hero__title">Twisha Pande</h1>
-          <p class="hero__tagline">
-            Aspiring dermatologist <span aria-hidden="true">·</span>
-            Founder of Global Climate Crisis <span aria-hidden="true">·</span>
-            Pianist &amp; novelist
-          </p>
-          <p class="hero__intro">I care about the health of people and the planet. I lead a student non-profit fighting climate change in my community, and I’m working toward a career in medicine.</p>
-          <div class="hero__actions">
-            <a href="#climate" class="btn btn--primary">View my work</a>
-            <a href="resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener">Download résumé</a>
-          </div>
-        </div>
+    <!-- ================= HERO ================= -->
+    <section class="hero wrap" id="top">
+      <p class="kicker">Portfolio · 2026 edition</p>
+      <div class="hero__row">
+        <h1 class="hero__name">
+          <span>Twisha</span>
+          <span class="outline">Pande</span>
+        </h1>
+        <a href="#projects" class="badge" aria-label="Scroll to projects">
+          <svg viewBox="0 0 120 120" class="badge__ring" aria-hidden="true">
+            <defs><path id="circle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+            <text><textPath href="#circle" textLength="286" lengthAdjust="spacing">MEDICINE · RESEARCH · COMMUNITY · MUSIC ·</textPath></text>
+          </svg>
+          <span class="badge__core">↓</span>
+        </a>
+      </div>
 
-        <!-- TODO: replace the placeholder with a real headshot, e.g. <img src="twisha.jpg" alt="Twisha Pande"> -->
-        <div class="hero__photo">
-          <div class="placeholder placeholder--round">Add a photo<br>of yourself</div>
+      <div class="hero__row hero__row--bottom">
+        <p class="hero__tagline">Southern California student working where <span class="hl">medicine, research and community</span> meet. I build tools that help patients speak up for their own health.</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--accent">See my work <span aria-hidden="true">↓</span></a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
         </div>
+      </div>
+
+      <dl class="facts">
+        <div><dt>Studying</dt><dd>High school · Southern California · top 2% of my grade</dd></div>
+        <div><dt>Currently</dt><dd>Research in Dr. Paula Diaconescu’s lab at UCLA</dd></div>
+        <div><dt>Interested in</dt><dd>Biotechnology, genomics, accessible healthcare</dd></div>
+        <div><dt>Also</dt><dd>Pianist, music producer, founder of Global Climate Crisis</dd></div>
+      </dl>
+    </section>
+
+    <!-- marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Python</span><i>✦</i><span>scikit-learn</span><i>✦</i><span>Keras</span><i>✦</i><span>Transformers</span><i>✦</i><span>Patient-centered design</span><i>✦</i><span>Lab research</span><i>✦</i><span>Public speaking</span><i>✦</i><span>Fundraising</span><i>✦</i><span>Piano</span><i>✦</i><span>Logic Pro</span><i>✦</i>
+        <span>Python</span><i>✦</i><span>scikit-learn</span><i>✦</i><span>Keras</span><i>✦</i><span>Transformers</span><i>✦</i><span>Patient-centered design</span><i>✦</i><span>Lab research</span><i>✦</i><span>Public speaking</span><i>✦</i><span>Fundraising</span><i>✦</i><span>Piano</span><i>✦</i><span>Logic Pro</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section wrap" id="projects">
+      <div class="section__head">
+        <div>
+          <p class="kicker">(01) · Selected work</p>
+          <h2 class="title">Things I’ve worked on</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="health">Health</button>
+          <button class="chip" data-filter="research">Research</button>
+          <button class="chip" data-filter="community">Community</button>
+        </div>
+      </div>
+
+      <div class="projects">
+        <!-- 1. Purple Pulse -->
+        <article class="card card--wide" data-cat="health">
+          <div class="card__media card__media--gallery">
+            <span class="card__num">01 / 04</span><span class="card__tag">Health</span>
+            <button class="shot shot--tall" data-full="assets/dropping-off-journals.jpg" data-caption="Dropping off finished Purple Pulse lupus journals">
+              <img src="assets/dropping-off-journals.jpg" alt="A basket of spiral-bound Purple Pulse lupus journals wrapped in lavender tissue paper, being dropped off" loading="lazy">
+            </button>
+            <button class="shot" data-full="assets/purple-pulse-page-1.jpg" data-caption="“What is Purple Pulse?” page">
+              <img src="assets/purple-pulse-page-1.jpg" alt="Journal page: What is Purple Pulse, with the team members listed" loading="lazy">
+            </button>
+            <button class="shot" data-full="assets/purple-pulse-page-2.jpg" data-caption="“Today’s Reflection” daily tracking page">
+              <img src="assets/purple-pulse-page-2.jpg" alt="Journal page: Today's Reflection, tracking medication, sun exposure, stress, sleep and symptoms" loading="lazy">
+            </button>
+            <button class="shot" data-full="assets/purple-pulse-page-3.jpg" data-caption="“Patterns I Noticed” symptom checklist">
+              <img src="assets/purple-pulse-page-3.jpg" alt="Journal page: Patterns I Noticed, a symptom checklist grouped by body system" loading="lazy">
+            </button>
+          </div>
+          <div class="card__body">
+            <p class="meta">2025 – now · Health · Journal design</p>
+            <h3>Purple Pulse</h3>
+            <p>Select pages from Purple Pulse, a supportive, accessible journal designed with authors, lupus patients, and Stanford clinicians to help patients track and identify triggers to share with their doctor.</p>
+            <p class="role">Student team of four · Symptom tracking, patient advocacy</p>
+          </div>
+        </article>
+
+        <!-- 2. Machine learning -->
+        <article class="card" data-cat="research">
+          <div class="card__media">
+            <span class="card__num">02 / 04</span><span class="card__tag">Research</span>
+            <button class="shot shot--fill" data-full="assets/github-repo.png" data-caption="ws-variant-prioritization repository">
+              <img src="assets/github-repo.png" alt="GitHub repository ws-variant-prioritization: AI-guided screening tool for variant prioritization in Williams-Beuren syndrome" loading="lazy">
+            </button>
+          </div>
+          <div class="card__body">
+            <p class="meta">2026 · Machine learning · Genomics</p>
+            <h3>Variant prioritization for Williams-Beuren syndrome</h3>
+            <p>GitHub repository of my current project: building a machine learning model in Python with scikit-learn and Keras on public genomic data, using transformers to learn to prioritize the genetic variants linked to Williams-Beuren syndrome.</p>
+            <p class="role">Independent project · Python, scikit-learn, Keras</p>
+            <!-- NOTE: this repo is currently PRIVATE. Make it public on GitHub, or visitors will get a 404. -->
+            <a class="link-arrow" href="https://github.com/twpande/ws-variant-prioritization" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- 3. BSNA -->
+        <article class="card" data-cat="community">
+          <div class="card__media card__media--video">
+            <span class="card__num">03 / 04</span><span class="card__tag">Community</span>
+            <video controls preload="none" playsinline poster="assets/bsna-poster.jpg">
+              <source src="assets/bsna-convention.mp4" type="video/mp4">
+              Your browser can’t play this video.
+            </video>
+          </div>
+          <div class="card__body">
+            <p class="meta">2019 – now · Community · Public speaking</p>
+            <h3>Brahman Samaj of North America</h3>
+            <p>Clips from various Brahman Samaj of North America conferences: giving celebratory speeches, hosting medical panels at the national convention, and fundraising for enriching programs. I also published <em>“The Significance of Sandhyavandana”</em> in BSNA’s quarterly journal <em>Brahmavani</em> and <em>“Sanatan Wisdom Evident in Modern Technology”</em> (in print, not yet online).</p>
+            <p class="role">Youth President · Speaker · Panel host · Fundraiser</p>
+            <!-- Brahma Vani, Vol. XXIX (2025): "The Significance of Sandhya Vandana" is on page 43 -->
+            <a class="link-arrow" href="https://drive.google.com/file/d/13PE3An1NFrOaOmoTd-6IBXAOFjX2hwEl/view" target="_blank" rel="noopener">Read my article in Brahma Vani (page 43) <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- 4. UCLA -->
+        <article class="card card--wide card--text" data-cat="research">
+          <div class="card__body">
+            <div class="card__topline"><span class="card__num">04 / 04</span><span class="card__tag">Research</span></div>
+            <p class="meta">2026 · Chemistry · Biomaterials</p>
+            <h3>UCLA research: Diaconescu Lab</h3>
+            <p class="lead-text">Work at Dr. Paula Diaconescu’s organometallic chemistry research lab at UCLA, creating materials that help injured muscle regrow instead of scarring.</p>
+            <p class="role">Full experimental details omitted as this work is not yet published.</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- ============ IMPACT STATS ============ -->
-    <section class="stats" aria-label="Impact at a glance">
-      <div class="stat reveal"><span class="stat__num"><mark class="todo">[##]</mark></span><span class="stat__label">beach &amp; campus cleanups led</span></div>
-      <div class="stat reveal"><span class="stat__num"><mark class="todo">[###]</mark></span><span class="stat__label">volunteers mobilized</span></div>
-      <div class="stat reveal"><span class="stat__num">10+</span><span class="stat__label">years of piano training</span></div>
-      <div class="stat reveal"><span class="stat__num">Top 2%</span><span class="stat__label">academic rank in my grade</span></div>
-    </section>
-
-    <!-- ============ GLOBAL CLIMATE CRISIS (feature case study) ============ -->
-    <section class="section" id="climate">
-      <header class="section__head reveal">
-        <p class="section__kicker">Founder · <mark class="todo">[20XX]</mark>–present</p>
-        <h2 class="section__title">Global Climate Crisis</h2>
-        <p class="section__lead">A student-led non-profit tackling climate change through local action and education.</p>
-      </header>
-
-      <div class="case reveal">
-        <div class="case__block">
-          <h3>The problem</h3>
-          <p>Climate change can feel distant and overwhelming, so many people don’t take action. I believe <em>“the greatest threat to our planet is the belief that someone else will save it”</em> (Robert Swan), and I wanted to give people in my community concrete ways to help.</p>
+    <!-- ================= ABOUT (light) ================= -->
+    <section class="about" id="about">
+      <div class="wrap about__grid">
+        <div class="about__side">
+          <figure class="about__photo">
+            <img src="assets/twisha-headshot.jpg" alt="Headshot of Twisha Pande" loading="lazy">
+          </figure>
+          <figure class="about__clip" id="squirrel">
+            <video controls preload="none" playsinline poster="assets/squirrel-poster.jpg" aria-label="Video: Twisha caring for an injured squirrel">
+              <source src="assets/squirrel-rescue.mp4" type="video/mp4">
+              Your browser can’t play this video.
+            </video>
+            <figcaption class="mono">Caring for an injured squirrel</figcaption>
+          </figure>
         </div>
-        <div class="case__block">
-          <h3>What I did</h3>
-          <ul class="ticks">
-            <li>Founded the organization and recruited <mark class="todo">[#]</mark> student members</li>
-            <li>Organized beach cleanups that bring volunteers together to remove trash from local shorelines</li>
-            <li>Gave climate-awareness talks at nursing homes and schools</li>
-            <li>Led campus cleanups at elementary schools to teach young students environmental stewardship</li>
-            <li>Ran workshops on reducing carbon footprints, such as plant-based meals, electric vehicles and flying less</li>
-          </ul>
-        </div>
-        <div class="case__block case__block--result">
-          <h3>Impact</h3>
-          <dl class="impact">
-            <div><dt><mark class="todo">[###] lbs</mark></dt><dd>of trash removed</dd></div>
-            <div><dt><mark class="todo">[##]</mark></dt><dd>schools &amp; nursing homes reached</dd></div>
-            <div><dt><mark class="todo">[###]</mark></dt><dd>people at talks &amp; workshops</dd></div>
+        <div>
+          <p class="kicker kicker--dark">(02) · About</p>
+          <h2 class="title title--dark">I like problems that are <span class="mark">half people,</span> half science.</h2>
+          <div class="about__cols">
+            <p>I first got into biology by trying to figure out why our pet fish kept dying, and testing the perfect tank water pH and ammonia levels to stop it. Through trial and error, I realized that biology works in combination with chemistry and technology.</p>
+            <p>These days I split my time between the research lab at UCLA, writing code to analyze biological data, and whichever biotech project is eating my weekends. I'm happiest when an idea moves past theory and actually works in a real, living environment.</p>
+          </div>
+          <dl class="rows">
+            <div><dt>Aiming for</dt><dd>Biotechnology, and medicine that reaches everyone</dd></div>
+            <div><dt>Training</dt><dd>
+              <p><strong>Stanford Summer Session courses:</strong> Structure &amp; Reactivity of Carbon-Based Molecules; Introduction to Physiology</p>
+              <p><strong>Skills:</strong> Python, C/C++, JavaScript, R, scikit-learn, Keras, GitHub</p>
+            </dd></div>
+            <div><dt>Recharging</dt><dd>Caring for injured animals, travel, reading and my dog <a href="#squirrel" class="inline-link">(watch the squirrel video)</a></dd></div>
           </dl>
         </div>
       </div>
+    </section>
 
-      <!-- TODO: replace placeholders with real photos from your events -->
-      <div class="photo-grid reveal">
-        <figure><div class="placeholder">Photo: beach cleanup</div><figcaption>Beach cleanup · <mark class="todo">[location, date]</mark></figcaption></figure>
-        <figure><div class="placeholder">Photo: talk at a school or nursing home</div><figcaption>Climate talk · <mark class="todo">[location, date]</mark></figcaption></figure>
-        <figure><div class="placeholder">Photo: elementary campus cleanup</div><figcaption>Campus cleanup · <mark class="todo">[school, date]</mark></figcaption></figure>
+    <!-- ================= SERVICE ================= -->
+    <section class="section wrap" id="service">
+      <p class="kicker">(03) · Service</p>
+      <h2 class="title">Where I’ve given back</h2>
+
+      <div class="service">
+        <ol class="timeline">
+          <li>
+            <span class="timeline__date">2022 – now</span>
+            <div>
+              <h3>Founder</h3>
+              <p class="timeline__org">Global Climate Crisis</p>
+              <p>A student non-profit fighting climate change through local action: organizing beach cleanups, giving talks at nursing homes and schools, and leading campus cleanups that teach elementary students environmental stewardship.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline__date">2019 – now</span>
+            <div>
+              <h3>Youth President</h3>
+              <p class="timeline__org">Brahman Samaj of North America</p>
+              <p>Celebratory speeches, hosting medical panels at the national convention, and fundraising for enriching programs. <a href="#projects" class="inline-link">See project ↑</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline__date">2023 – now</span>
+            <div>
+              <h3>Youth Volunteer</h3>
+              <p class="timeline__org">Pratham USA</p>
+              <p>Supporting fundraising for a nonprofit closing learning gaps among underserved children in India, delivering youth speeches and helping with donor outreach and chapter events.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline__date">2023 – now</span>
+            <div>
+              <h3>Co-Founder</h3>
+              <p class="timeline__org">Youth Against Chronic Illness (YACI)</p>
+              <p>YACI, in collaboration with the Crohn's &amp; Colitis Foundation, enables me to facilitate support groups, fundraise, give youth presentations, and provide educational support to students.</p>
+            </div>
+          </li>
+        </ol>
+
+        <aside class="side">
+          <div class="side__card">
+            <p class="kicker">Highlights</p>
+            <h3>Recognition</h3>
+            <ul class="pills">
+              <li>Top 2% of class</li>
+              <li>President's Award</li>
+              <li>State &amp; Branch Honors, Certificate of Merit</li>
+              <li>USABO Semifinalist</li>
+              <li>AP Scholar with Distinction</li>
+              <li>National Recognition, College Board</li>
+            </ul>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- ============ MEDICINE ============ -->
-    <section class="section section--tint" id="medicine">
-      <header class="section__head reveal">
-        <p class="section__kicker">Future goal</p>
-        <h2 class="section__title">Medicine &amp; Dermatology</h2>
-      </header>
-
-      <div class="split reveal">
-        <div class="split__text">
-          <h3 class="subtitle">Why dermatology</h3>
-          <p>I aspire to become a dermatologist. I understand first-hand the profound impact skin conditions can have on a person’s confidence and daily life, and that empathy drives my ambition.</p>
-          <p>I also hope to travel internationally to educate communities in developing countries about health problems caused by nutritional deficiencies, such as dry skin from a lack of vitamins A, D, and E, zinc, and iron. I also want to raise awareness of how unclean water can cause skin conditions like chronic eczema and urticaria.</p>
-        </div>
-        <div class="split__side">
-          <h3 class="subtitle">Experience</h3>
-          <!-- TODO: add real medical/science experience, or delete items that don't apply -->
-          <ul class="timeline timeline--compact">
-            <li><span class="timeline__date"><mark class="todo">[20XX]</mark></span><strong><mark class="todo">[Shadowing / hospital volunteering]</mark></strong><p><mark class="todo">[Where, how many hours, what you learned]</mark></p></li>
-            <li><span class="timeline__date"><mark class="todo">[20XX]</mark></span><strong><mark class="todo">[Science course, research or summer program]</mark></strong><p><mark class="todo">[One line on what you did]</mark></p></li>
-          </ul>
+    <!-- ================= MUSIC ================= -->
+    <section class="section wrap" id="music">
+      <p class="kicker">(04) · Music</p>
+      <h2 class="title">What I play</h2>
+      <div class="music-feature">
+        <!-- Placeholder: swap for a studio photo or video, e.g.
+             <video controls preload="none" playsinline poster="assets/studio.jpg"><source src="assets/studio.mp4" type="video/mp4"></video> -->
+        <div class="placeholder-media" role="img" aria-label="Placeholder for a studio photo or video"><div><span>♪</span>Studio photo or video coming soon</div></div>
+        <div class="music-feature__text">
+          <p class="meta">Debut EP · Logic Pro</p>
+          <h3>Producing my debut EP</h3>
+          <p>Recording the final song for my debut EP. After completing Level 10 of the Certificate of Merit, earning State and Branch Honors, I started teaching myself music production, and I’ve been writing lyrics, arranging instruments, and mixing the tracks in Logic Pro.</p>
         </div>
       </div>
-    </section>
-
-    <!-- ============ MUSIC & WRITING ============ -->
-    <section class="section" id="arts">
-      <header class="section__head reveal">
-        <p class="section__kicker">Creative work</p>
-        <h2 class="section__title">Music &amp; Writing</h2>
-      </header>
-
-      <div class="duo">
-        <article class="panel reveal">
-          <h3 class="subtitle">🎹 Piano &amp; songwriting</h3>
-          <p>I’ve trained in piano since I was five, earning branch and state honors in the Certificate of Merit program for multiple years. I also sing in my school’s honors choir. I’m now writing and recording an original album, built around piano and a soothing tone.</p>
-          <!-- TODO: replace with a real recording, e.g.
-               <video controls src="recital.mp4"></video>  or a YouTube embed -->
-          <div class="placeholder placeholder--video">▶ Add a recital video or song clip</div>
+      <div class="toolkit toolkit--two">
+        <article class="tool">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v9M12 5v9M16 5v9"/></svg>
+          <h3>Piano</h3>
+          <p>Classically trained since age five. Certificate of Merit with branch and state honors across multiple years.</p>
         </article>
-
-        <article class="panel reveal">
-          <h3 class="subtitle">📖 Sci-fi novel</h3>
-          <p class="book-title"><mark class="todo">[Novel title]</mark></p>
-          <p><mark class="todo">[Two-sentence pitch: who the main character is, what they want, and what stands in the way.]</mark></p>
-          <blockquote class="excerpt"><mark class="todo">[A short excerpt, 2–4 sentences, from your favorite passage.]</mark></blockquote>
-          <p class="muted">Status: finished, in the publishing process.</p>
+        <article class="tool">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+          <h3>Songwriting</h3>
+          <p>Writing, arranging and mixing original songs for my debut EP.</p>
         </article>
-      </div>
-    </section>
-
-    <!-- ============ SERVICE ============ -->
-    <section class="section section--tint" id="service">
-      <header class="section__head reveal">
-        <p class="section__kicker">Volunteering</p>
-        <h2 class="section__title">Service &amp; International Efforts</h2>
-      </header>
-
-      <div class="split reveal">
-        <div class="split__text">
-          <h3 class="subtitle">Pratham USA</h3>
-          <p class="muted"><mark class="todo">[Your role]</mark> · <mark class="todo">[20XX]</mark>–<mark class="todo">[20XX]</mark></p>
-          <!-- TODO: rewrite in your own words -->
-          <p>Pratham USA supports Pratham, one of India’s largest non-profits, which improves literacy and learning for children in underserved communities.</p>
-          <ul class="ticks">
-            <li><mark class="todo">[What you did, e.g. organized a book drive or fundraiser]</mark></li>
-            <li><mark class="todo">[Result, e.g. $X raised or X books donated]</mark></li>
-          </ul>
-        </div>
-        <img class="photo" src="books for charity.png" alt="Books collected for charity" loading="lazy">
-      </div>
-    </section>
-
-    <!-- ============ ACHIEVEMENTS TIMELINE ============ -->
-    <section class="section" id="achievements">
-      <header class="section__head reveal">
-        <p class="section__kicker">Highlights</p>
-        <h2 class="section__title">Achievements</h2>
-      </header>
-
-      <ol class="timeline reveal">
-        <li>
-          <span class="timeline__date"><mark class="todo">[20XX]</mark></span>
-          <strong>Founded Global Climate Crisis</strong>
-          <p>Started a student non-profit focused on cleanups and climate education.</p>
-        </li>
-        <li>
-          <span class="timeline__date"><mark class="todo">[20XX]</mark></span>
-          <strong>Black belt in Tae Kwon Do</strong>
-          <p>Earned after five years of training, and was skipped ahead two belts along the way.</p>
-        </li>
-        <li>
-          <span class="timeline__date"><mark class="todo">[20XX–20XX]</mark></span>
-          <strong>Piano Certificate of Merit: branch &amp; state honors</strong>
-          <p>Completed the program through <mark class="todo">[Level ##]</mark>, with honors across multiple years.</p>
-        </li>
-        <li>
-          <span class="timeline__date"><mark class="todo">[20XX]</mark></span>
-          <strong>Completed a sci-fi novel</strong>
-          <p>Wrote a full-length novel, now in the publishing process.</p>
-        </li>
-        <li>
-          <span class="timeline__date">Ongoing</span>
-          <strong>Top 2% academic ranking</strong>
-          <p>Consistently ranked in the top 2 percent of my grade.</p>
-        </li>
-      </ol>
-    </section>
-
-    <!-- ============ ABOUT (short) ============ -->
-    <section class="section section--tint" id="about">
-      <header class="section__head reveal">
-        <h2 class="section__title">A little more about me</h2>
-      </header>
-      <div class="about reveal">
-        <p>Beyond school, I’m the friend people come to for help, whether that’s homework, a hard day, or someone to listen. I’ve acted in several school drama productions, and I recharge by being outdoors and with the people I love.</p>
-        <ul class="chips" aria-label="Hobbies">
-          <li>📚 Reading</li>
-          <li>🎤 Singing &amp; songwriting</li>
-          <li>🎭 Theater</li>
-          <li>✈️ Traveling</li>
-          <li>🏖️ The beach</li>
-          <li>🤝 Volunteering</li>
-          <li>🐶 My dog</li>
-        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="footer" id="contact">
-    <h2 class="footer__title">Let’s connect</h2>
-    <div class="footer__links">
-      <a href="mailto:pandetwisha10@gmail.com">✉️ pandetwisha10@gmail.com</a>
-      <a href="resume.pdf" target="_blank" rel="noopener">📄 Résumé (PDF)</a>
-      <!-- TODO: add LinkedIn if you have one -->
+  <!-- ================= CONTACT ================= -->
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <p class="kicker">(05) · Contact</p>
+      <h2 class="contact__title">Let’s make<br>something <span class="accent">good.</span></h2>
+      <div class="contact__row">
+        <p class="contact__text">Have a question about my projects or research, or an opportunity to share? My inbox is open.</p>
+        <div class="contact__email">
+          <p class="mono">pandetwisha10@gmail.com</p>
+          <div class="hero__actions">
+            <button class="btn btn--accent" id="copyEmail" data-email="pandetwisha10@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+              <span>Copy email</span>
+            </button>
+            <a class="btn btn--ghost" href="mailto:pandetwisha10@gmail.com">Send an email</a>
+          </div>
+        </div>
+      </div>
+      <div class="linkrow">
+        <a href="https://github.com/twpande" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="#projects">Purple Pulse <span aria-hidden="true">↗</span></a>
+        <a href="hangman.html">Word game <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer__bar">
+        <p class="mono">© <span id="year">2026</span> Twisha Pande. Designed and built between classes.</p>
+        <a href="#top" class="mono">Back to top ↑</a>
+      </div>
     </div>
-    <p class="footer__copy">© <span id="year"></span> Twisha Pande · <a href="hangman.html">Play a word game</a></p>
   </footer>
+
+  <!-- image lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
+    <img id="lightboxImg" alt="">
+    <p id="lightboxCaption" class="mono"></p>
+  </dialog>
 
   <script src="script.js"></script>
 </body>

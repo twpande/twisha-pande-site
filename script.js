@@ -44,19 +44,69 @@
     cards.forEach(card => card.classList.toggle("is-hidden", f !== "all" && card.dataset.cat !== f));
   }));
 
-  // Lightbox for screenshots and journal pages
+  // Photo pop-up: big close button, tap background / Escape / phone back button to close
   const box = document.getElementById("lightbox");
   const boxImg = document.getElementById("lightboxImg");
   const boxCap = document.getElementById("lightboxCaption");
-  document.querySelectorAll(".shot[data-full]").forEach(btn => btn.addEventListener("click", () => {
+  const closeBtn = document.getElementById("lightboxClose");
+  let isOpen = false, closing = false, opener = null, savedY = 0;
+
+  const lockScroll = () => {
+    savedY = window.scrollY;
+    document.documentElement.classList.add("lb-open");
+    // iOS Safari ignores overflow:hidden on body, so pin the page in place
+    Object.assign(document.body.style, { position: "fixed", top: `-${savedY}px`, left: "0", right: "0" });
+  };
+  const unlockScroll = () => {
+    document.documentElement.classList.remove("lb-open");
+    Object.assign(document.body.style, { position: "", top: "", left: "", right: "" });
+    const html = document.documentElement, prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = "auto"; // jump back without the smooth-scroll animation
+    window.scrollTo(0, savedY);
+    html.style.scrollBehavior = prev;
+  };
+
+  const openBox = btn => {
+    if (isOpen) return;
+    opener = btn;
     boxImg.src = btn.dataset.full;
     boxImg.alt = btn.querySelector("img")?.alt || "";
     boxCap.textContent = btn.dataset.caption || "";
-    if (typeof box.showModal === "function") box.showModal();
-    else window.open(btn.dataset.full, "_blank");
-  }));
-  document.getElementById("lightboxClose").addEventListener("click", () => box.close());
-  box.addEventListener("click", e => { if (e.target === box) box.close(); });
+    box.hidden = false;
+    isOpen = true;
+    lockScroll();
+    // add a history entry so the phone's back button/swipe closes the photo instead of leaving the site
+    history.pushState({ lightbox: true }, "");
+    closeBtn.focus({ preventScroll: true });
+  };
+  const hideBox = () => {
+    if (!isOpen) return;
+    isOpen = false;
+    closing = false;
+    box.hidden = true;
+    boxImg.removeAttribute("src");
+    unlockScroll();
+    opener?.focus({ preventScroll: true });
+  };
+  // every way of closing goes through history, so the extra entry is always removed
+  const closeBox = () => {
+    if (!isOpen || closing) return; // ignore repeat taps while the back navigation is in progress
+    closing = true;
+    if (history.state && history.state.lightbox) history.back();
+    else hideBox();
+  };
+
+  document.querySelectorAll(".shot[data-full]").forEach(btn => btn.addEventListener("click", () => openBox(btn)));
+  closeBtn.addEventListener("click", e => { e.stopPropagation(); closeBox(); });
+  box.addEventListener("click", e => { if (e.target !== boxImg) closeBox(); });
+  window.addEventListener("popstate", hideBox);
+  document.addEventListener("keydown", e => {
+    if (!isOpen) return;
+    if (e.key === "Escape") { e.preventDefault(); closeBox(); }
+    if (e.key === "Tab") { e.preventDefault(); closeBtn.focus(); } // keep focus inside the pop-up
+  });
+  // if the page is reloaded while a pop-up history entry is current, drop it
+  if (history.state && history.state.lightbox) history.replaceState(null, "");
 
   // Copy email
   const copyBtn = document.getElementById("copyEmail");
